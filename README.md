@@ -45,6 +45,6 @@ Dziedziczenie: klasy SolidFood i Drink dziedziczą po klasie ogólnej FoodItem i
 Polimorfizm: metody GetCalories() i GetInfo() są nadpisane (override) w SolidFood i Drink. W Meal są wywoływane przez wspólny typ FoodItem.
 Abstrakcja: interfejs ICalorieSource definiuje wspólny kontrakt na liczenie kalorii, a klasa abstrakcyjna FoodItem jest ogólnym szablonem produktu (nie można utworzyć jej obiektu bezpośrednio).
 
-Użycie AIUżycie AI:
+Użycie AI:
 AI posłużyło jako wsparcie przy analizie wymagań zadania, redagowaniu opisu projektu oraz skonsultowaniu problemu z ucinaniem ułamków przy dzieleniu całkowitym (int) podczas przeliczania kalorii w klasach SolidFood i Drink.
 
